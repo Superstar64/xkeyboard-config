@@ -2016,25 +2016,25 @@
         <variant>
           <configItem>
             <name>left_hand</name>
-            <description>Braille (left-handed)</description>
+            <description>Braille (one-handed, left)</description>
           </configItem>
         </variant>
         <variant>
           <configItem>
             <name>left_hand_invert</name>
-            <description>Braille (left-handed inverted thumb)</description>
+            <description>Braille (one-handed, left, inverted thumb)</description>
           </configItem>
         </variant>
         <variant>
           <configItem>
             <name>right_hand</name>
-            <description>Braille (right-handed)</description>
+            <description>Braille (one-handed, right)</description>
           </configItem>
         </variant>
         <variant>
           <configItem>
             <name>right_hand_invert</name>
-            <description>Braille (right-handed inverted thumb)</description>
+            <description>Braille (one-handed, right, inverted thumb)</description>
           </configItem>
         </variant>
       </variantList>
@@ -3000,7 +3000,13 @@
         <variant>
           <configItem>
             <name>mac</name>
-            <description>English (Macintosh)</description>
+            <description>English (Macintosh, ABC, ANSI)</description>
+          </configItem>
+        </variant>
+        <variant>
+          <configItem>
+            <name>mac-iso</name>
+            <description>English (Macintosh, ABC, ISO)</description>
           </configItem>
         </variant>
         <variant>
@@ -3060,13 +3066,13 @@
         <variant>
           <configItem>
             <name>dvorak-l</name>
-            <description>English (Dvorak, left-handed)</description>
+            <description>English (Dvorak, one-handed, left)</description>
           </configItem>
         </variant>
         <variant>
           <configItem>
             <name>dvorak-r</name>
-            <description>English (Dvorak, right-handed)</description>
+            <description>English (Dvorak, one-handed, right)</description>
           </configItem>
         </variant>
         <variant>
@@ -3084,7 +3090,13 @@
         <variant>
           <configItem>
             <name>dvorak-mac</name>
-            <description>English (Dvorak, Macintosh)</description>
+            <description>English (Dvorak, Macintosh, ANSI)</description>
+          </configItem>
+        </variant>
+        <variant>
+          <configItem>
+            <name>dvorak-mac-iso</name>
+            <description>English (Dvorak, Macintosh, ISO)</description>
           </configItem>
         </variant>
         <variant>
@@ -4958,12 +4970,6 @@
         </variant>
         <variant>
           <configItem>
-            <name>kana86</name>
-            <description>Japanese (Kana 86)</description>
-          </configItem>
-        </variant>
-        <variant>
-          <configItem>
             <name>OADG109A</name>
             <description>Japanese (OADG 109A)</description>
           </configItem>
@@ -6434,6 +6440,12 @@
         </variant>
         <variant>
           <configItem>
+            <name>colemak</name>
+            <description>Swedish (Colemak)</description>
+          </configItem>
+        </variant>
+        <variant>
+          <configItem>
             <name>mac</name>
             <description>Swedish (Macintosh)</description>
           </configItem>
@@ -6573,6 +6585,12 @@
           <configItem>
             <name>pat</name>
             <description>Thai (Pattachote)</description>
+          </configItem>
+        </variant>
+        <variant>
+          <configItem>
+            <name>mnc</name>
+            <description>Thai (Manoonchai)</description>
           </configItem>
         </variant>
       </variantList>
@@ -6720,6 +6738,12 @@
         </variant>
         <variant>
           <configItem>
+            <name>winkeysenhanced</name>
+            <description>Ukrainian (Windows Enhanced)</description>
+          </configItem>
+        </variant>
+        <variant>
+          <configItem>
             <name>macOS</name>
             <description>Ukrainian (macOS)</description>
           </configItem>
@@ -6795,6 +6819,12 @@
           <configItem>
             <name>urd-nla</name>
             <description>Urdu (Pakistan, NLA)</description>
+          </configItem>
+        </variant>
+        <variant>
+          <configItem>
+            <name>pak_urdu_phonetic</name>
+            <description>Urdu (Pak Urdu Phonetic)</description>
           </configItem>
         </variant>
         <variant>
@@ -7277,6 +7307,12 @@
       </option>
       <option>
         <configItem>
+          <name>lv3:caps_switch_capslock_with_ctrl</name>
+          <description>Caps Lock; Ctrl+Caps Lock for original Caps Lock action</description>
+        </configItem>
+      </option>
+      <option>
+        <configItem>
           <name>lv3:bksl_switch</name>
           <description>Backslash</description>
         </configItem>
@@ -7625,6 +7661,12 @@
       </option>
       <option>
         <configItem>
+          <name>caps:return</name>
+          <description>Make Caps Lock an additional Return key</description>
+        </configItem>
+      </option>
+      <option>
+        <configItem>
           <name>caps:super</name>
           <description>Make Caps Lock an additional Super</description>
         </configItem>
@@ -7645,6 +7687,12 @@
         <configItem>
           <name>caps:numlock</name>
           <description>Make Caps Lock an additional Num Lock</description>
+        </configItem>
+      </option>
+      <option>
+        <configItem>
+          <name>caps:ctrl_shifted_capslock</name>
+          <description>Make Caps Lock an additional Ctrl and Shift + Caps Lock the regular Caps Lock</description>
         </configItem>
       </option>
       <option>
@@ -7748,6 +7796,12 @@
         <configItem>
           <name>altwin:swap_lalt_lwin</name>
           <description>Left Alt is swapped with Left Win</description>
+        </configItem>
+      </option>
+      <option>
+        <configItem>
+          <name>altwin:swap_ralt_rwin</name>
+          <description>Right Alt is swapped with Right Win</description>
         </configItem>
       </option>
       <option>
@@ -7911,6 +7965,24 @@
         <configItem>
           <name>numpad:shift3</name>
           <description>Shift does not cancel Num Lock, chooses 3rd level instead</description>
+        </configItem>
+      </option>
+      <option>
+        <configItem>
+          <name>hyper:mod2</name>
+          <description>Map Hyper to Mod2 (conflict with NumLock)</description>
+        </configItem>
+      </option>
+      <option>
+        <configItem>
+          <name>hyper:mod3</name>
+          <description>Map Hyper to Mod3 (conflict with LevelFive)</description>
+        </configItem>
+      </option>
+      <option>
+        <configItem>
+          <name>hyper:mod4</name>
+          <description>Map Hyper to Mod4 (conflict with Super)</description>
         </configItem>
       </option>
       <option>
@@ -8303,6 +8375,18 @@
         <configItem>
           <name>shortcuts:qwerty</name>
           <description>Force shortcut symbols to US Qwerty</description>
+        </configItem>
+      </option>
+    </group>
+    <group allowMultipleSelection="true">
+      <configItem>
+        <name>fkeys</name>
+        <description>Function keys</description>
+      </configItem>
+      <option>
+        <configItem>
+          <name>fkeys:basic_13-24</name>
+          <description>Use F13-F24 as usual function keys</description>
         </configItem>
       </option>
     </group>

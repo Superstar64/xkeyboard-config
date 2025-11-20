@@ -184,6 +184,11 @@ default xkb_keycodes "evdev" {
 	// Extended keys that may be generated on "Internet" keyboards.
 	// evdev has standardize names for these.
 
+	<ZEHA> =  93;	// #define KEY_ZENKAKUHANKAKU      85
+			// Besides the name given by the kernel, the usual
+			// Japanese Hankaku/Zenkaku key is <HZTG>. <ZEHA> is
+			// generally unused, except by some notebooks which use
+			// it to toggle the touchpad.
 	<LNFD> = 109;	// #define KEY_LINEFEED            101
 
 	@evdevkeys@
@@ -197,6 +202,9 @@ default xkb_keycodes "evdev" {
 	<SUPR> =   206;
 	<HYPR> =   207;
 
+	// These indexes and names are hardcoded in various places:
+	// libxkbcommon, xf86-input-evdev and xf86-input-libinput drivers, etc.
+	// Do not change them without synchronizing!
 	indicator 1  = "Caps Lock";
 	indicator 2  = "Num Lock";
 	indicator 3  = "Scroll Lock";
